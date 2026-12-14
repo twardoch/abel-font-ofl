@@ -28,15 +28,15 @@ NARROW LETTERS, WIDE REACH — headlines that fit.
 This is the design-source repository — the editable masters plus a reference
 build. The fonts are the product; nothing here changes their shapes.
 
-| Path | What it is |
-| --- | --- |
-| `sources/Abel.glyphs` | Glyphs.app source (single master) |
-| `sources/Abel.vfj` / `.vfc` | FontLab sources |
-| `sources/AbelVF1.vfj` / `.vfc` | Variable-font FontLab sources |
-| `sources/Abel.ttf` | Reference build (Version 2.002, 259 glyphs) |
-| `old/version-1.002/` | The original 2011 release, kept for provenance |
-| `OFL.txt` | License |
-| `FONTLOG.txt` | Version history and authorship, per OFL convention |
+| Path                           | What it is                                         |
+| ------------------------------ | -------------------------------------------------- |
+| `sources/Abel.glyphs`          | Glyphs.app source (single master)                  |
+| `sources/Abel.vfj` / `.vfc`    | FontLab sources                                    |
+| `sources/AbelVF1.vfj` / `.vfc` | Variable-font FontLab sources                      |
+| `sources/Abel.ttf`             | Reference build (Version 2.002, 259 glyphs)        |
+| `old/version-1.002/`           | The original 2011 release, kept for provenance     |
+| `OFL.txt`                      | License                                            |
+| `FONTLOG.txt`                  | Version history and authorship, per OFL convention |
 
 ## Using the font
 

@@ -9,6 +9,7 @@ below version the *repository*.
 ## [Unreleased]
 
 ### Added
+
 - Font validation script (`tests/validate_fonts.py`): every `.ttf`/`.otf`
   parses with fontTools and carries the required name records plus OFL license
   metadata. Runnable locally and under pytest.
@@ -17,23 +18,28 @@ below version the *repository*.
 - Concept icon at `docs/assets/icon.png`.
 
 ### Changed
+
 - Rewrote `README.md`: text specimen, repository layout, install snippet,
   validation instructions, and license note.
 - Expanded `.gitignore` with font-build output, Python, and generated-snapshot
   entries.
 
 ### Removed
+
 - Untracked generated cruft `llms.txt` (a ~4.8 MB codebase snapshot) and
   `md.txt` (a stray path file). Neither belongs in version control.
 
 ### Fixed
+
 - Repaired 7 missing tree objects in git history (referenced by the `v1.0.0`
   and `6a23c34` commits) via `git fetch --refetch`; `git fsck` is now clean.
 
 ## [1.0.1] — 2025-09-24
+
 - Prior tagged release (font Version 2.002).
 
 ## [1.0.0]
+
 - First tagged repository release after conversion to `.glyphs` sources.
 
 ## Font history
